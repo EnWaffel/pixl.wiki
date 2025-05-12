@@ -26,7 +26,7 @@ Objects that are always used as pointers have a typedef with uppercase letters. 
 
 ## Error Handling
 
-pixl provides the px::Error class for error handling. When an error occurrs it will be outputted to the console by default. This can be changed with the ```errorLogging``` variable in the ```InitOptions```. When this options is disabled, a error popup will be displayed instead.
+pixl provides the px::Error class for error handling. When an error occurrs it will be outputted to the console by default. This can be changed with the ```errorLogging``` variable in the ```InitOptions```. When this options is disabled, an error popup will be displayed instead.
 
 ```c++
 px::Error::HasError() // returns true if an error has occurred (and not been cleared).
