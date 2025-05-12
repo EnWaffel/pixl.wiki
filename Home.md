@@ -10,7 +10,8 @@ Welcome to the pixl wiki!
 ### How to load JSON from a package?
 
 > Make sure you have actually added your package to the AssetManager (px::AssetManager::AddPackage())  
-> This example is using nlohmann's json library: https://github.com/nlohmann/json
+> This example is using nlohmann's json library: https://github.com/nlohmann/json  
+> NOTE: This also works without packages. The GetStream function looks for a file stream or package stream.
 
 ```c++
 #include <nlohmann/json.hpp>
